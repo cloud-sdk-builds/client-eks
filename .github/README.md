@@ -1,12 +1,12 @@
 # 🟡 Community Browser CDN Build – JavaScript SDK Client Package
 
 This repository provides a **community-maintained, browser-ready distribution** of the npm module
-[`@aws-sdk/client-eks`](https://www.npmjs.com/package/@aws-sdk/client-eks/v/3.1196.0).
+[`@aws-sdk/client-eks`](https://www.npmjs.com/package/@aws-sdk/client-eks/v/3.1197.0).
 
 Refer to the links below for detailed documentation:
 - All Services - [https://cloud-sdk-builds.github.io](https://cloud-sdk-builds.github.io/)
 - @aws-sdk/client-eks - [https://cloud-sdk-builds.github.io/?sdk=client-eks](https://cloud-sdk-builds.github.io/?sdk=client-eks)
-- @aws-sdk/client-eks v3.1196.0 - [https://cloud-sdk-builds.github.io/?sdk=client-eks&version=3.1196.0](https://cloud-sdk-builds.github.io/?sdk=client-eks&version=3.1196.0)
+- @aws-sdk/client-eks v3.1197.0 - [https://cloud-sdk-builds.github.io/?sdk=client-eks&version=3.1197.0](https://cloud-sdk-builds.github.io/?sdk=client-eks&version=3.1197.0)
 
 Each package is **automatically built and published to a CDN**, allowing developers to use the SDK client **directly in browsers** with **zero bundling or build steps**.
 
@@ -33,13 +33,13 @@ You can use this package directly in the browser via **jsDelivr** using an **imp
 CDN URL
 
 ```text
-https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-eks@3.1196.0/index.min.mjs
+https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-eks@3.1197.0/index.min.mjs
 ```
 
 SRI SHA Hash
 
 ```text
-sha384-1aRT+K1sXNKzttZZ1Q8hpsKxaUM3zmogzAHfi0FWAvoilU8xyzMG9Sj3gO4mZkel
+sha384-0uP3CuZ/78D82MzNMA4R3ZOcQ9NYpElg2WfOy26m9BWBOwGxRl1goCTVzaB0EtuR
 ```
 
 ### 📌 Latest Version
@@ -66,10 +66,10 @@ ImportMap
 <script type="importmap">
       {
         "imports": {
-            "@aws-sdk/client-eks": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-eks@3.1196.0/index.min.mjs"
+            "@aws-sdk/client-eks": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-eks@3.1197.0/index.min.mjs"
         },
           "integrity": {
-            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-eks@3.1196.0/index.min.mjs": "sha384-1aRT+K1sXNKzttZZ1Q8hpsKxaUM3zmogzAHfi0FWAvoilU8xyzMG9Sj3gO4mZkel"
+            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-eks@3.1197.0/index.min.mjs": "sha384-0uP3CuZ/78D82MzNMA4R3ZOcQ9NYpElg2WfOy26m9BWBOwGxRl1goCTVzaB0EtuR"
         }
       }
 </script>
@@ -86,10 +86,10 @@ Full Importmap Example
             <script type="importmap">
                   {
                     "imports": {
-                        "@aws-sdk/client-eks": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-eks@3.1196.0/index.min.mjs"
+                        "@aws-sdk/client-eks": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-eks@3.1197.0/index.min.mjs"
                     },
                       "integrity": {
-                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-eks@3.1196.0/index.min.mjs": "sha384-1aRT+K1sXNKzttZZ1Q8hpsKxaUM3zmogzAHfi0FWAvoilU8xyzMG9Sj3gO4mZkel"
+                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-eks@3.1197.0/index.min.mjs": "sha384-0uP3CuZ/78D82MzNMA4R3ZOcQ9NYpElg2WfOy26m9BWBOwGxRl1goCTVzaB0EtuR"
                     }
                   }
             </script>
@@ -156,7 +156,7 @@ Replace
 
 When using CDN builds in production environments:
 
-* Always pin to a specific version (`@3.1196.0`)
+* Always pin to a specific version (`@3.1197.0`)
 * Avoid using `latest` in production to prevent unexpected breaking changes
 
 ---
@@ -176,7 +176,7 @@ https://github.com/cloud-sdk-builds/.github/issues
 This distribution follows the license terms included in the repository:
 
 ```
-https://github.com/cloud-sdk-builds/client-eks/blob/refs/tags/3.1196.0/LICENSE
+https://github.com/cloud-sdk-builds/client-eks/blob/refs/tags/3.1197.0/LICENSE
 ```
 
 ---
